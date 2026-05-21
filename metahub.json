@@ -1,0 +1,14 @@
+{
+  "name": "E2E Consumer Test Agent",
+  "slug": "test-consumer-agent",
+  "kind": "agent",
+  "description": "A permanent test agent used to validate consumer-side workflows in end-to-end tests.",
+  "version": "1.0.0",
+  "author": {
+    "handle": "metahub-test-bot",
+    "name": "MetaHub Test Bot"
+  },
+  "homepage": "https://github.com/metahub-test/test-consumer-agent",
+  "license": "MIT",
+  "tags": ["test", "e2e", "agent"]
+}
